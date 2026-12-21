@@ -1,7 +1,6 @@
 import numpy
-from srxraylib.plot.gol import plot, set_qt
+from srxraylib.plot.gol import plot
 
-set_qt()
 
 filename = "matsuyama_tolerances_akb.dat"
 a = numpy.loadtxt(filename)

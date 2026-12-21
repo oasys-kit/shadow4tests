@@ -1,8 +1,6 @@
 import numpy
 
-from srxraylib.plot.gol import set_qt
 
-set_qt()
 
 from shadow4.tools.graphics import plotxy
 

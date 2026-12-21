@@ -276,8 +276,6 @@ def run_beamline(beam_in, oe_list, iwrite=0):
 # main
 #
 if __name__ == "__main__":
-    from srxraylib.plot.gol import set_qt
-    set_qt()
 
     method = 1 # 0=shadow, 1=rotation of coefficients
 

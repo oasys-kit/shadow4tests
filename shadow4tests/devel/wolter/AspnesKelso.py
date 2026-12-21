@@ -1,4 +1,4 @@
-from srxraylib.plot.gol import plot_scatter, set_qt
+from srxraylib.plot.gol import plot_scatter
 from shadow4tests.compatibility.beam3 import Beam3
 from shadow4.sources.source_geometrical.source_grid_polar import SourceGridPolar
 import numpy

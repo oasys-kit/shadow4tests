@@ -74,9 +74,7 @@ if __name__ == "__main__":
     from numpy.testing import assert_almost_equal
     import Shadow
     from shadow4.sources.source_geometrical.grid_cartesian import  SourceGridCartesian
-    from srxraylib.plot.gol import set_qt
 
-    set_qt()
 
     source = SourceGridCartesian.initialize_collimated_source(real_space=[10., 0.0, 10.0], real_space_points=[100, 1, 100])
 

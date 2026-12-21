@@ -273,8 +273,6 @@ def check_xoppy():
 if __name__ == "__main__":
     DO_PLOTS = True
 
-    from srxraylib.plot.gol import set_qt
-    set_qt()
 
     # TO DO: check errors with shadow3 pre_mlayer_scan
     # check_xoppy_defauls()

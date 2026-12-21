@@ -358,8 +358,6 @@ def minishadow_run_mesh_mirror():
     Beam3.initialize_from_shadow4_beam(newbeam).write('ministar.01')
 
 if __name__ == "__main__":
-    from srxraylib.plot.gol import set_qt
-    set_qt()
 
     create_start_files()
     create_gaussian_bump(do_plot=False)

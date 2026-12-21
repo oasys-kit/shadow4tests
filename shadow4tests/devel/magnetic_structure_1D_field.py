@@ -174,7 +174,7 @@ class MagneticStructure1DField(MagneticStructure):
 
 if __name__ == "__main__":
 
-    from srxraylib.plot.gol import plot, set_qt
+    from srxraylib.plot.gol import plot
 
     L = 1.605  # m
 

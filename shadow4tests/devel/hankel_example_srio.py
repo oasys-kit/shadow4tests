@@ -14,8 +14,7 @@ the vectorisation of the :func:`.HankelTransforms.iqdht` (and
 
 """
 
-from srxraylib.plot.gol import set_qt, plot, plot_image
-set_qt()
+from srxraylib.plot.gol import plot, plot_image
 
 # %%
 # First import the standard libraries
